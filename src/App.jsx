@@ -1,29 +1,25 @@
-import Header from './Header.jsx'
-import Footer from './Footer.jsx'
-import Food from './Food.jsx'
-import Card from './Card.jsx'
-import "tailwindcss";
+import Header from './components/Header'
+import Footer from './components/Footer'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+import Home from './pages/Home'
+import About from './pages/About'
 
 function App() {
-  // Diri mag edit
   return (
-    <>
+    <BrowserRouter>
       <Header />
-      {/*
-      <Food />
-      */}
-      <div className="flex justify-center items-center min-h-screen">
-      <Card />
-      </div>
- 
-      <br></br>
-  
+
+      <main className="min-h-screen">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+        </Routes>
+      </main>
 
       <Footer />
-    </>
-  );
-
-
+    </BrowserRouter>
+  )
 }
 
 export default App
