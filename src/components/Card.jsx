@@ -1,4 +1,4 @@
-import profilePic from './assets/chrolo.jpg';
+import profilePic from '../assets/chrolo.jpg';
 
 
 function Card() {
